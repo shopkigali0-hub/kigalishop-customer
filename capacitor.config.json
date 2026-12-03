@@ -1,0 +1,13 @@
+{
+  "appId": "rw.kigalishop.customer",
+  "appName": "KigaliShop",
+  "webDir": "www",
+  "server": {
+    "url": "https://kigalishop.web.app/",
+    "cleartext": false,
+    "allowNavigation": ["kigalishop.web.app"]
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
